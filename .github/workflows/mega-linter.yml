@@ -96,8 +96,7 @@ jobs:
           #     github.ref == 'refs/heads/main'
           #   }}
           # Progressive rollout: pull requests lint their changes, main lints everything
-          VALIDATE_ALL_CODEBASE: true # TEMPORARY
-          X_OLD: >-
+          VALIDATE_ALL_CODEBASE: >-
             ${{
               github.event_name == 'push' &&
               github.ref == 'refs/heads/main'
