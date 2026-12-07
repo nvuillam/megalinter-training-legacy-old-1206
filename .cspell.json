@@ -6,11 +6,26 @@
     "**/.pnpm-lock.json",
     ".vscode",
     "megalinter",
+    "nvuillam",
     "package-lock.json",
     "report"
   ],
   "language": "en",
   "noConfigSearch": true,
-  "words": ["megalinter", "oxsecurity"],
+  "words": [
+    "artipacked",
+    "DEVSKIM",
+    "mailutils",
+    "megalinter",
+    "nvuillam",
+    "octo",
+    "oxsecurity",
+    "SARIF",
+    "sqlfluff",
+    "stefanzweifel",
+    "tflint",
+    "venv",
+    "zizmor"
+  ],
   "version": "0.2"
 }
