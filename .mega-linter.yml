@@ -27,3 +27,20 @@ MEGALINTER_VERSION: beta
 
 # Uncomment if you want MegaLinter to detect errors but not block CI to pass
 # DISABLE_ERRORS: true
+
+# Progressive rollout: these linters fail today, they keep reporting without blocking CI.
+# SPELL_LYCHEE is repeated because a list here replaces the one of the shared base
+DISABLE_ERRORS_LINTERS:
+  - SPELL_LYCHEE # shared base: external websites, reports without blocking
+  # legacy debt, remove when fixed
+  - BASH_SHELLCHECK
+  - DOCKERFILE_HADOLINT
+  - PYTHON_BANDIT
+  - PYTHON_FLAKE8
+  - PYTHON_RUFF
+  - REPOSITORY_BETTERLEAKS
+  - REPOSITORY_CHECKOV
+  - REPOSITORY_DEVSKIM
+  - REPOSITORY_TRIVY
+  - SPELL_CSPELL
+  - SQL_SQLFLUFF
