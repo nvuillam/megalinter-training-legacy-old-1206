@@ -6,8 +6,6 @@
     "**/.pnpm-lock.json",
     ".vscode",
     "megalinter",
-    "noqa",
-    "nvuillam",
     "package-lock.json",
     "report"
   ],
