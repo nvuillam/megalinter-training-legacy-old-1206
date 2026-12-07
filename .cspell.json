@@ -6,7 +6,6 @@
     "**/.pnpm-lock.json",
     ".vscode",
     "megalinter",
-    "nvuillam",
     "package-lock.json",
     "report"
   ],
@@ -19,6 +18,7 @@
     "ignorefile",
     "mailutils",
     "megalinter",
+    "noqa",
     "nvuillam",
     "octo",
     "oxsecurity",
