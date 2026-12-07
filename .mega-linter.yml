@@ -31,7 +31,6 @@ MEGALINTER_VERSION: beta
 DISABLE_ERRORS_LINTERS:
   - SPELL_LYCHEE # shared base: external websites, reports without blocking
   # legacy debt, remove when fixed
-  - BASH_SHELLCHECK
   - DOCKERFILE_HADOLINT
   - PYTHON_BANDIT
   - PYTHON_FLAKE8
