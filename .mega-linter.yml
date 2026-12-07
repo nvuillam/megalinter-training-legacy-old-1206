@@ -34,4 +34,3 @@ REPOSITORY_TRIVY_ARGUMENTS: --ignorefile .trivyignore.yaml
 DISABLE_ERRORS_LINTERS:
   - SPELL_LYCHEE # shared base: external websites, reports without blocking
   # legacy debt, remove when fixed
-  - SQL_SQLFLUFF
